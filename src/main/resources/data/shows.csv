@@ -1,0 +1,6 @@
+id,code,title,ticketPrice,seats,genre
+1,MV-001,Mai 2024,95000,120,Romance
+2,MV-002,Dune Part Two,120000,85,Sci-Fi
+3,MV-003,Kung Fu Panda 4,85000,60,Animation
+4,MV-004,Exhuma,110000,40,Horror
+5,MV-005,Interstellar IMAX,150000,0,Sci-Fi
