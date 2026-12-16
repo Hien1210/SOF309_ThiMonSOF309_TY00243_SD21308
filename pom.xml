@@ -210,7 +210,7 @@
             </build>
         </profile>
 
-        <!-- 4. Selenium Profile (hỗ trợ cả JUnit 5 và TestNG) -->
+        <!-- 4. Selenium Profile (JUnit 5 Page Object tests) -->
         <profile>
             <id>selenium</id>
             <build>
@@ -225,16 +225,10 @@
                                 <artifactId>surefire-junit-platform</artifactId>
                                 <version>3.5.2</version>
                             </dependency>
-                            <dependency>
-                                <groupId>org.apache.maven.surefire</groupId>
-                                <artifactId>surefire-testng</artifactId>
-                                <version>3.5.2</version>
-                            </dependency>
                         </dependencies>
                         <configuration>
                             <includes>
                                 <include>**/selenium/**/*Test*.java</include>
-                                <include>**/selenium/**/*TestNG.java</include>
                             </includes>
                         </configuration>
                     </plugin>
